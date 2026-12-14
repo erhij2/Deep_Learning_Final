@@ -1,0 +1,5 @@
+Weighted F1 : 0.6723
+SoftCons    : 0.7581
+HardCons    : 0.6787 
+
+max_pooling
