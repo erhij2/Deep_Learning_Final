@@ -1,0 +1,15 @@
+{
+  "best_epoch": 7,
+  "best_weighted_f1": 0.8189922235855408,
+  "model_name": "microsoft/deberta-v3-base",
+  "epochs": 8,
+  "batch_size": 16,
+  "learning_rate": 1e-05,
+  "max_length": 128,
+  "optimizer": "Adam",
+  "loss": "single_label_classification (CrossEntropyLoss)",
+  "weight_decay": 0,
+  "scheduler": "none (constant LR)",
+  "seed": 42,
+  "model_selection": "best_dev_weighted_f1"
+}
