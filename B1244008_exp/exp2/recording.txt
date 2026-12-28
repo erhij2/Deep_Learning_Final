@@ -1,3 +1,0 @@
-Weighted F1 : 0.6597
-SoftCons    : 0.8087
-HardCons    : 0.6751   (277 組)
